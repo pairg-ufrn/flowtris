@@ -1,0 +1,3 @@
+﻿Score,"SCORE"
+HighScore,"HIGH SCORE"
+SlowDown,"SLOWING DOWN"

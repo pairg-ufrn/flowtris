@@ -1,0 +1,140 @@
+﻿Score,"PLACAR"
+HighScore,"HIGH SCORE"
+SlowDown,"DESACELERANDO"
+Options,"CONFIGURAÇÕES"
+LabelGameMode,"MODO DE JOGO"
+LabelLanguage,"IDIOMA"
+EraseData,"APAGAR DADOS DE JOGO"
+Back,"VOLTA"
+Play,"JOGAR"
+Options,"OPÇÕES"
+Quit,"SAIR"
+Warning,"AVISO"
+TextWarningEraseData,"Tem certeza que quer apagar todos os dados de jogo? Você não pode desfazer."
+Yes,"SIM"
+No,"NÃO"
+Speed,"RAPIDEZ"
+Reserve,"RESERVA"
+Space,"ESPAÇO"
+Menu,"MENU"
+PauseMenu,"PAUSAR"
+QuitGame,"ENCERRAR PARTIDA"
+Rotate,"RODAR"
+HardDrop,"CAIR COM
+TUDO"
+Controls,"CONTROLES"
+Move,"MOVER"
+HoldPiece,"SEGURAR
+PEÇA"
+GotIt,"CERTO"
+Mission,"MISSÃO"
+AcceptMission,"ACEITAR MISSÃO?"
+AcceptMissionExplanation1,"APERTE ENTER PARA SIM"
+AcceptMissionExplanation2,"OU BACKSPACE PARA NÃO (PEGA NOVA MISSÃO)"
+Example,"Exemplo"
+Next,"PRÓXIMO"
+MissionAccepted,"MISSÃO ACEITA"
+MissionAcceptedExplanation,"COMPLETE PARA GANHAR"
+Pause,"PAUSADO"
+MainMenu,"MENU PRINCIPAL"
+Settings,"CONFIGURAÇÕES"
+Resume,"RESUMIR"
+ShowGhostPiece,"MOSTRAR PEÇA FANTASMA"
+ShowNextPiece,"MOSTRAR PRÓXIMA PEÇA"
+Quitting,"SAINDO"
+AreYouSureQuit,"TEM CERTEZA QUE QUER SAIR?"
+NoQuitReturnGame,"NÃO, VOLTAR AO JOGO"
+YesQuitGame,"SIM, ENCERRAR JOGO"
+Survey,"Pesquisa"
+FillSurveyStatePrompt,"Poderia preencher uma pesquisa sobre o jogo? Não vai demorar."
+YesFillSurvey,"Sim, preencher"
+NoFillSurvey,"Não, não preencher"
+FillSurveyDispPrompt,"Você poderia responder a uma pesquisa antes de jogar? Não vai demorar muito."
+Practice,"PRATICAR"
+PracticeHardPrompt,"Quer praticar os controles antes de jogar?"
+YesPractice,"sim, praticar"
+NoPractice,"não, não praticar"
+ReturnToMainMenu,"retornar ao menu principal"
+WhichVersionSurveyPrompt,"Que versão da pesquisa gostaria de responder?"
+LongVersionSurvey,"versão longa 
+(33~36 questões)
+uns 4 minutos"
+ShortVersionSurvey,"versão curta 
+(9~13 questões)
+uns 2 minutos"
+WhyQuitPrompt,"Poderia por favor dizer por que saiu do jogo?"
+Submit,"enviar"
+Start,"iniciar"
+StartingHardModePrompt,"O jogo vai começar. Se prepare!"
+LetsGo,"vamos nessa"
+GameOver,"FIM DE JOGO"
+TimePlayed,"TEMPO DE JOGO"
+PlayAgain,"JOGAR DE NOVO"
+PracticeMode,"MODO TREINO"
+QuitPratice,"ACABAR TREINO"
+LabelAnswer1,"Discordo fortemente"
+LabelAnswer2,"Discordo"
+LabelAnswer3,"Discordo um pouco"
+LabelAnswer4,"Nem concordo nem discordo"
+LabelAnswer5,"Concordo um pouco"
+LabelAnswer6,"Concordo"
+LabelAnswer7,"Concordo fortemente"
+NextSmall,"próximo"
+BackSmall,"volta"
+SubmitSmall,"enviar"
+TimeLabel,"TEMPO"
+TCLETitle,"TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO"
+TCLEText,"<b>TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO</b><br>
+
+<b>Esclarecimentos</b><br>
+Este é um convite para você participar da pesquisa: “Avaliação de um novo instrumento para autoavaliação do estado de fluxo em jogos digitais: a Gaming Optimal Experience Scale (GOES)”, que tem como pesquisador responsável Fábio Phillip Rocha Marques.<br>
+Esta pesquisa pretende validar um novo instrumento para avaliar a experiência ótima de jogadores durante a jogatina de um jogo digital. <br>
+O motivo que nos leva a fazer este estudo vem da necessidade de se ter um instrumento válido e aplicável para o contexto de jogos que avalie a experiência de jogador, embasada em uma teoria da psicologia.<br>
+Você é livre para jogar o jogo no tempo que quiser, e pode sair das partidas em qualquer momento que não se sinta confortável. <br>
+Caso decida participar, você será solicitado a preencher um questionário de perfil demográfico com questões referentes ao seu perfil como jogador de jogos digitais. Em seguida, será apresentado a um headset que será utilizado no experimento para coletar dados de ondas cerebrais referentes à sua atenção durante o experimento. O headset é leve, seguro e não-invasivo, é posicionado como um leve capacete, e funciona como um relógio inteligente (smartwatch), coletando dados referentes à níveis de atenção. Logo depois, você será apresentado ao jogo do experimento, que é um jogo baseado em Tetris. Após aprender como o jogo funciona, você irá colocar o headset na cabeça e começará a jogar o jogo. <br>
+Após terminar de jogar uma partida de jogo, você será convidado a preencher um questionário sobre sua experiência durante o jogo. Você não será julgado pelas suas respostas, e apenas terá de refletir sobre o que sentiu enquanto jogava. Você pode optar por não responder qualquer pergunta, e sua escolha em não responder não afetará sua participação no estudo. As questões são projetadas para coletar informações importantes, mas respeitamos sua privacidade. Você será identificado com um ID aleatório, e todas as suas respostas aos questionários serão guardadas de forma anônima. Estamos disponíveis a qualquer momento para tirar qualquer dúvida ou preocupação durante os questionários.<br>
+Você poderá alterar o brilho da tela em qualquer momento durante o experimento. Caso você sinta cansaço por ficar na mesma postura, pode interromper o jogo em qualquer momento. Queremos que você se sinta confortável enquanto joga, portanto, por favor, certifique-se de ajustar o brilho e a posição de sua tela antes de jogar. Lembre-se da importância de tirar pausas regularmente.<br>
+Apesar de o jogo ser divertido e empolgante, é possível que alguns desafios propostos durante o jogo possam lhe causar um leve estresse ou alguma outra reação emocional. É importante que você tire pausas regularmente durante o jogo e cuide bem da sua saúde mental. Também, caso você apresente algum quadro de epilepsia, problemas cardíacos, transtornos de ansiedade, problema de visão não corrigido, dores de cabeça frequentes, restrições motoras superiores que possam interferir na sua experiência de jogo, ou outras condições médicas que possam estar relacionadas com níveis elevados de desafio em jogos, consulte um médico antes de jogar.<br>
+Como benefícios da pesquisa você poderá aprender sobre situações que indicam que você está gostando de jogar um jogo, o que lhe ajudará a refletir mais sobre os jogos que joga. Também, você estará contribuindo para que pesquisadores da área de jogos possam ter bons instrumentos para avaliar a experiência de jogadores, o que os ajuda a trazer jogos que possam te trazer experiências melhores.<br>
+Em caso de complicações ou danos à saúde que você possa ter relacionado com a pesquisa, compete ao pesquisador responsável garantir o direito à assistência integral e gratuita, que será prestada imediatamente quando solicitado. <br>
+Durante todo o período da pesquisa, você poderá tirar suas dúvidas ligando para Fábio Phillip Rocha Marques, de endereço Rua Dom José Tomaz 1051 Ed. Solar do Tirol, apto. 101, e-mail fabiophillip@hotmail.com e telefone (084)99924-2511.<br>
+Você tem o direito de se recusar a participar ou retirar seu consentimento, em qualquer fase da pesquisa, sem nenhum prejuízo para você.<br>
+Os dados que você irá nos fornecer serão confidenciais e serão divulgados apenas em congressos ou publicações científicas, sempre de forma anônima, não havendo divulgação de nenhum dado que possa lhe identificar. Esses dados serão guardados pelo pesquisador responsável por essa pesquisa em local seguro e por um período de 5 anos.<br>
+Alguns gastos pela sua participação nessa pesquisa serão assumidos pelo pesquisador e reembolsados para você.<br>
+Se você sofrer qualquer dano decorrente desta pesquisa, sendo ele imediato ou tardio, previsto ou não, você será indenizado.<br>
+Qualquer dúvida sobre a ética dessa pesquisa, você deverá entrar em contato com o Comitê de Ética em Pesquisa UFRN - Lagoa Nova Campus Central (CEP Central/UFRN) - instituição que avalia a ética das pesquisas antes que elas comecem e fornece proteção aos participantes das mesmas, no telefone (84) 9.9193-6266 (WhatsApp) ou no e-mail cepufrn@reitoria.ufrn.br. Você poderá ir pessoalmente à sede do CEP, de segunda a sexta, das 08h00min às 12h00min e das 14h00min às 18h00min, localizado na Universidade Federal do Rio Grande do Norte (UFRN), av. Sen. Salgado Filho, 3000, bairro Lagoa Nova. Natal/RN. CEP: 59078-900. Também é possível agendar atendimento por chamada de vídeo, conforme disponibilidade da secretaria. Ou ainda terá a possibilidade de contatar a Conep, Comissão Nacional de Ética em Pesquisa, através do telefone (61) 3315-5877 e do e-mail conep@saude.gov.br. <br><br>
+<b>Declaração do pesquisador responsável</b><br>
+Como pesquisador responsável pelo estudo Avaliação de um novo instrumento para autoavaliação do estado de fluxo em jogos digitais: a Gaming Optimal Experience Scale (GOES), declaro que assumo a inteira responsabilidade de cumprir fielmente os procedimentos metodologicamente e direitos que foram esclarecidos e assegurados ao participante desse estudo, assim como manter sigilo e confidencialidade sobre a identidade do mesmo.<br>
+Declaro ainda estar ciente que na inobservância do compromisso, ora assumido, infringirei as normas e diretrizes propostas pela Resolução 466/12 do Conselho Nacional de Saúde – CNS, que regulamenta as pesquisas envolvendo o ser humano. <br><br>
+<b>Consentimento Livre e Esclarecido</b><br>
+Após ter sido esclarecido sobre os objetivos, importância e o modo como os dados serão coletados nessa pesquisa, além de conhecer os riscos, desconfortos e benefícios que ela trará para mim e ter ficado ciente de todos os meus direitos, concordo em participar da pesquisa  “Avaliação de um novo instrumento para autoavaliação do estado de fluxo em jogos digitais: a Gaming Optimal Experience Scale (GOES)”, e autorizo a divulgação das informações por mim fornecidas em congressos e/ou publicações científicas desde que nenhum dado possa me identificar. <br><br><br>"
+AgeLabel,"Idade (anos)"
+AgeAnswer1,"18-24 anos"
+AgeAnswer2,"25-34 anos"
+AgeAnswer3,"35-44 anos"
+AgeAnswer4,"45-54 anos"
+AgeAnswer5,"Acima de 55 anos"
+GenderLabel,"Gênero"
+GenderAnswer1,"Masculino"
+GenderAnswer2,"Feminino"
+GenderAnswer3,"Prefiro não informar"
+GenderAnswer4,"Outro:"
+EducationLabel,"Qual sua escolaridade?"
+EducationAnswer1,"Ensino Fundamental Incompleto"
+EducationAnswer2,"Ensino Fundamental Completo"
+EducationAnswer3,"Ensino Médio Imcompleto"
+EducationAnswer4,"Ensino Médio Completo"
+EducationAnswer5,"Ensino Superior Incompleto"
+EducationAnswer6,"Ensino Superior Completo"
+EducationAnswer7,"Pós-graduação Incompleta"
+EducationAnswer8,"Pós-graduação Completa"
+DemographicSurveyAsk,"Poderia nos contar um pouco mais sobre você? É rapidinho!"
+LikePlayingGamesQuestion,"Você gosta de jogar jogos digitais?"
+KnowTetrisQuestion,"Você conhece Tetris?"
+LikeTetrisQuestion,"Você gosta de Tetris?"
+notSure,"NÃO SEI DIZER"
+ageHint,"(deve ser entre 18 e 99)"
+doNotShow,"não mostrar isso novamente"
+healthReminderText,"Parabéns pelo jogo! Lembre-se de fazer uma pausa e se hidratar. Você merece um descanso."
+warningAnswerQuestions,"Por favor responda as perguntas"
+DemographicSurveyTitle,"Sobre Você"

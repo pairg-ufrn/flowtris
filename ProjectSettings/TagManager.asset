@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Audio
+  - Score
+  - speedfeedback
+  - HighScore
+  - Mission
+  - MissionProgress
+  - PanelHoldPiece
+  - PanelMissionMode
+  - PanelNextPiece
+  - MissionFillBar
+  - HelpHardDrop
+  - HelpHoldPiece
+  - ButtonInGameSettings
+  - GhostPiece
+  - SpeedValue
+  - ImageExampleMission
+  - TextRewardMission
+  - HelpQuitGame
+  - TimerEasyMode
+  - DebugTimer
+  - MissionProgressBar
+  - TimePlayedGameOver
+  - speedFillBar
+  - surveyQuestion
+  - surveyQuestion1
+  - surveyQuestion2
+  - surveyQuestion3
+  - surveyQuestion4
+  - surveyQuestion5
+  - surveyQuestion6
+  - labelScore
+  - surveyInstructions
+  - RealTimeEasyMode
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - ScoreMission
+  - survey
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: survey
+    uniqueID: 1474739037
+    locked: 0

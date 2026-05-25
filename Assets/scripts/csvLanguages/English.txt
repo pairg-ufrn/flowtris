@@ -1,0 +1,139 @@
+﻿Score,"SCORE"
+HighScore,"HIGH SCORE"
+SlowDown,"SLOWING DOWN"
+Options,"OPTIONS"
+LabelGameMode,"GAME MODE"
+LabelLanguage,"LANGUAGE"
+EraseData,"ERASE GAME DATA"
+Back,"BACK"
+Play,"PLAY"
+Options,"OPTIONS"
+Quit,"QUIT"
+Warning,"WARNING"
+TextWarningEraseData,"Are you sure you want to erase all game data? This can't be undone."
+Yes,"YES"
+No,"NO"
+Speed,"SPEED"
+Reserve,"RESERVE"
+Space,"SPACE"
+Menu,"MENU"
+PauseMenu,"PAUSE"
+QuitGame,"QUIT GAME"
+Rotate,"ROTATE"
+HardDrop,"HARD
+DROP"
+Controls,"CONTROLS"
+Move,"MOVE"
+HoldPiece,"HOLD
+PIECE"
+GotIt,"GOT IT"
+Mission,"MISSION"
+AcceptMission,"ACCEPT MISSION?"
+AcceptMissionExplanation1,"PRESS ENTER FOR YES"
+AcceptMissionExplanation2,"OR BACKSPACE FOR NO (GET NEW MISSION)"
+Example,"Example"
+Next,"NEXT"
+MissionAccepted,"MISSION ACCEPTED"
+MissionAcceptedExplanation,"COMPLETE TO WIN"
+Pause,"PAUSE"
+MainMenu,"MAIN MENU"
+Settings,"SETTINGS"
+Resume,"RESUME"
+ShowGhostPiece,"SHOW GHOST PIECE"
+ShowNextPiece,"SHOW NEXT PIECE"
+Quitting,"QUITTING"
+AreYouSureQuit,"ARE YOU SURE YOU WANT TO QUIT?"
+NoQuitReturnGame,"NO, RETURN TO GAME"
+YesQuitGame,"YES, QUIT GAME"
+Survey,"SURVEY"
+FillSurveyStatePrompt,"Could you please answer a quick survey about what you experienced? It will help a lot!"
+YesFillSurvey,"yes, fill survey"
+NoFillSurvey,"no, don't fill"
+FillSurveyDispPrompt,"Could you please answer a survey before playing? It will help a lot!"
+Practice,"PRACTICE"
+PracticeHardPrompt,"Would you like to practice the controls before starting?"
+YesPractice,"yes, pratice"
+NoPractice,"no, don't practice"
+ReturnToMainMenu,"return to main menu"
+WhichVersionSurveyPrompt,"Which version of the survey would you like to answer?"
+LongVersionSurvey,"long version 
+(33~36 questions)
+about 4 minutes"
+ShortVersionSurvey,"short version 
+(9~13 questions)
+about 2 minutes"
+WhyQuitPrompt,"Would you please tell us why you quit the game?"
+Submit,"send"
+Start,"start"
+StartingHardModePrompt,"The game is about to start. Get Ready!"
+LetsGo,"let's go"
+GameOver,"GAME OVER"
+TimePlayed,"TIME PLAYED"
+PlayAgain,"PLAY AGAIN"
+PracticeMode,"PRACTICE MODE"
+QuitPratice,"QUIT PRACTICE"
+LabelAnswer1,"Strongly disagree"
+LabelAnswer2,"Disagree"
+LabelAnswer3,"Somewhat disagree"
+LabelAnswer4,"Neither disagree nor agree"
+LabelAnswer5,"Somewhat agree"
+LabelAnswer6,"Agree"
+LabelAnswer7,"Strongly agree"
+NextSmall,"next"
+BackSmall,"back"
+SubmitSmall,"submit"
+TimeLabel,"TIME"
+TCLETitle,"INFORMED CONSENT FORM FOR DATA COLLECTION"
+TCLEText,"<b>INFORMED CONSENT FORM FOR DATA COLLECTION</b><br>
+
+<b>Clarifications</b><br>
+This is an invitation for you to participate in the research: “Evaluation of a new instrument for self-assessment of the state of flow in digital games: the Gaming Optimal Experience Scale (GOES)”, whose lead researcher is Fábio Phillip Rocha Marques.<br>
+This research aims to validate a new instrument to assess the optimal experience of players while playing a digital game. <br>
+The reason that leads us to conduct this study comes from the need to have a valid and applicable instrument for the context of games that assesses the player experience, based on a theory of psychology.<br>
+You are free to play the game for as long as you want, as many matches as you want, and you can leave the matches at any time that you do not feel comfortable. <br>
+After finishing playing a match, you will be invited to fill out a questionnaire about your experience during the game. You will not be judged by your answers, and you will simply be asked to reflect on how you felt while playing. You can choose not to answer any question, and your choice not to answer will not affect your participation in the study. The questions are designed to collect important information, but we respect your privacy. You will be identified with a random ID, and all your responses to the questionnaires will be stored anonymously. We are available at any time to answer any questions or concerns during the questionnaires.<br>
+You will be able to change the brightness of your screen at any time during the experiment. If you feel tired from staying in the same position, you can stop the game at any time. We want you to feel comfortable while playing, so please be sure to adjust the brightness and position of your screen before playing. Remember to take regular breaks.<br>
+Although the game is fun and exciting, it is possible that some challenges during the game may cause you mild stress or some other emotional reaction. It is important that you take regular breaks during the game and take good care of your mental health. If you have any cases of epilepsy, heart problems, anxiety disorders, uncorrected vision problems, frequent headaches, upper motor restrictions that may interfere with your gaming experience, or other medical conditions that may be related to high levels of challenge in games, consult a doctor before playing.<br>
+As a benefit of the research, you will be able to learn about situations that indicate that you are enjoying playing a game, which will help you reflect more on the games you play. You will also be helping researchers in the gaming field to have good instruments to evaluate the experience of players, which will help them to create games that can provide you with better experiences.<br>
+In case of complications or health damage that you may have related to the research, it is the responsibility of the researcher in charge to guarantee the right to full and free assistance, which will be provided immediately upon request.<br>
+Throughout the research period, you can ask questions by calling Fábio Phillip Rocha Marques, address Rua Dom José Tomaz 1051 Ed. Solar do Tirol, apto. 101, email fabiophillip@hotmail.com and telephone (084)99924-2511.<br>
+You have the right to refuse to participate or withdraw your consent, at any stage of the research, without any harm to you.<br>
+The data you provide us will be confidential and will only be disclosed at conferences or scientific publications, always anonymously, with no disclosure of any data that could identify you. This data will be stored by the researcher responsible for this research in a safe place for a period of 5 years.<br>
+Some expenses for your participation in this research will be assumed by the researcher and reimbursed to you.<br>
+If you suffer any harm resulting from this research, whether immediate or delayed, foreseen or not, you will be compensated.<br>
+If you have any questions about the ethics of this research, you should contact the Research Ethics Committee of UFRN - Lagoa Nova Campus Central (CEP Central/UFRN) - an institution that evaluates the ethics of research before it begins and provides protection to participants, by phone (84) 9.9193-6266 (WhatsApp) or by email cepufrn@reitoria.ufrn.br. You can go in person to the CEP headquarters, from Monday to Friday, from 8:00 am to 12:00 pm and from 2:00 pm to 6:00 pm, located at the Federal University of Rio Grande do Norte (UFRN), av. Sen. Salgado Filho, 3000, Lagoa Nova neighborhood. Natal/RN. Zip code: 59078-900. It is also possible to schedule a video call, subject to the availability of the secretariat. Or you can contact Conep, the National Commission for Research Ethics, by phone (61) 3315-5877 and by email conep@saude.gov.br. <br><br>
+<b>Declaration of the responsible researcher</b><br>
+As the researcher responsible for the study Evaluation of a new instrument for self-assessment of the state of flow in digital games: the Gaming Optimal Experience Scale (GOES), I declare that I assume full responsibility for faithfully complying with the methodological procedures and rights that were explained and assured to the participant of this study, as well as maintaining secrecy and confidentiality regarding the identity of the same.<br>
+I further declare that I am aware that by failing to comply with the commitment now assumed I will violate the rules and guidelines proposed by Resolution 466/12 of the National Health Council – CNS, which regulates research involving human beings. <br><br>
+<b>Free and Informed Consent</b><br>
+After having been informed about the objectives, importance and the way in which the data will be collected in this research, in addition to knowing the risks, discomforts and benefits that it will bring to me and having been made aware of all my rights, I agree to participate in the research “Evaluation of a new instrument for self-assessment of the state of flow in digital games: the Gaming Optimal Experience Scale (GOES)”, and I authorize the disclosure of the information provided by me in conferences and/or scientific publications as long as no data can identify me. <br><br><br>"
+AgeLabel,"Age (years)"
+AgeAnswer1,"18-24 years"
+AgeAnswer2,"25-34 years"
+AgeAnswer3,"35-44 years"
+AgeAnswer4,"45-54 years"
+AgeAnswer5,"Above 55 years"
+GenderLabel,"Gender"
+GenderAnswer1,"Male"
+GenderAnswer2,"Female"
+GenderAnswer3,"I'd rather not tell"
+GenderAnswer4,"Other:"
+EducationLabel,"What is your education level?"
+EducationAnswer1,"Incomplete Elementary Education"
+EducationAnswer2,"Complete Elementary Education"
+EducationAnswer3,"Incomplete High School"
+EducationAnswer4,"Complete High School"
+EducationAnswer5,"Some Undergraduate Study"
+EducationAnswer6,"Bachelor's Degree or Equivalent"
+EducationAnswer7,"Some Graduate Studies (no degree)"
+EducationAnswer8,"Master's or Doctoral/PhD Degree"
+DemographicSurveyAsk,"Could you tell us a little bit about you? It will be quick!"
+LikePlayingGamesQuestion,"Do you like playing digital games?"
+KnowTetrisQuestion,"Do you know Tetris?"
+LikeTetrisQuestion,"Do you like Tetris?"
+notSure,"I'M NOT SURE"
+ageHint,"(must be between 18 and 99)"
+doNotShow,"do not show this again"
+healthReminderText,"Good game! Please answer the surveys about the game. They help bringing a better game."
+warningAnswerQuestions,"Please answer all questions"
+DemographicSurveyTitle,"About You"
