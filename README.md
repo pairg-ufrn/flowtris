@@ -11,7 +11,7 @@ Você pode experimentar a versão finalizada do jogo diretamente no seu navegado
 ---
 
 ## Contexto da Pesquisa
-Este projeto faz parte de uma linha de pesquisa acadêmica voltada à Interação Humano-Computador (IHC) e à psicologia. O objetivo principal do jogo é servir como uma ferramenta controlada para induzir, monitorar e avaliar a experiência ideal de engajamento do usuário, fundamentada na Teoria do Fluxo (Flow Theory). 
+Este projeto faz parte de uma linha de pesquisa acadêmica voltada à Computação. O objetivo principal do jogo é servir como uma ferramenta controlada para induzir, monitorar e avaliar a experiência ideal de engajamento do usuário, fundamentada na Teoria do Fluxo (Flow Theory). 
 
 A arquitetura do jogo permite a coleta de dados e a realização de testes experimentais em ambientes de pesquisa para a validação de modelos de experiência do usuário.
 
@@ -28,9 +28,3 @@ Caso queira explorar o código-fonte ou modificar o ambiente experimental na Uni
 
 3. Abra a pasta raiz do projeto através do Unity Hub.
 
-##  Autoria e Afiliação
-O desenvolvimento deste projeto e a pesquisa associada são conduzidos no âmbito institucional da Universidade Federal do Rio Grande do Norte (UFRN), vinculado ao grupo de pesquisa Physical Artifacts of Interaction Research Group (PAIRG).
-
-Pesquisador/Desenvolvedor: Fábio Phillip Rocha Marques
-
-Orientador: Prof. Dr. Leonardo Cunha de Miranda
